@@ -89,6 +89,13 @@ The Only requirement is an enthusiastic heart to learn.
 	 >- Exceptional participants may receive offers for an internship at Red Hat. The overall contest winner receives an e-shop coupon worth 10,000 CZK  <br>  
   
   <br>
+
+  ### 5- European Summer of Code (ESoC) [Link](https://github.com/european-summer-of-code/esoc2026)  
+        Student application opens  
+>-  ***European Summer of Code (ESoC)*** is an international program inspired by Google Summer of Code that enables students and early-career developers to contribute to open-source and applied AI projects across Europe under mentorship.  <br>
+
+<br>
+
   
 # <u> :man_technologist: `March` :four_leaf_clover: </u>  
   
